@@ -1,8 +1,7 @@
-# This Website was crafted by - @chaniru.lk - Instagram
-![Scrrenshot](./src/components/img/screenshot.png)
+# This Website was crafted by - @ashish_4377 - Instagram
 # About the AUTHOR
 
-Follow on instagram - @chaniru.lk 
+Follow on instagram - @ashish_4377 
 For more designs and inspiring website development /
 awwwards remakes :-)
 
